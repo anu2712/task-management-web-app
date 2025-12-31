@@ -1,0 +1,154 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f5f7fa;
+    color: #1f2937;
+}
+
+/* Header */
+.header {
+    background-color: #2563eb;
+    padding: 15px 40px;
+    color: white;
+}
+
+.header h2 {
+    margin: 0;
+}
+
+/* Main Section */
+.main {
+    display: flex;
+    justify-content: center;
+    margin-top: 40px;
+}
+
+/* Card */
+.card {
+    background-color: white;
+    width: 480px;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+.card h1 {
+    margin-top: 0;
+}
+
+.subtitle {
+    color: #6b7280;
+    margin-bottom: 20px;
+}
+
+/* Inputs */
+.input-group {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+
+.input-group input,
+.input-group select {
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #d1d5db;
+}
+
+.input-group button {
+    grid-column: span 2;
+    padding: 12px;
+    background-color: #2563eb;
+    border: none;
+    color: white;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.input-group button:hover {
+    background-color: #1d4ed8;
+}
+
+/* Search */
+#search {
+    width: 100%;
+    padding: 10px;
+    margin: 20px 0;
+    border-radius: 8px;
+    border: 1px solid #d1d5db;
+}
+
+/* Filters */
+.filters {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 15px;
+}
+
+.filters button {
+    background-color: #e5e7eb;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.filters button:hover {
+    background-color: #d1d5db;
+}
+
+/* Task List */
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+/* Task Card */
+li {
+    padding: 12px;
+    background-color: #f9fafb;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    border-left: 5px solid #2563eb;
+}
+
+/* Priority */
+li.high { border-color: #ef4444; }
+li.medium { border-color: #f59e0b; }
+li.low { border-color: #22c55e; }
+
+.completed {
+    text-decoration: line-through;
+    opacity: 0.6;
+}
+
+/* Task Buttons */
+li button {
+    margin-top: 8px;
+    margin-right: 6px;
+    padding: 6px 10px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 12px;
+}
+
+li button:first-of-type {
+    background-color: #22c55e;
+    color: white;
+}
+
+li button:last-of-type {
+    background-color: #ef4444;
+    color: white;
+}
+
+/* Footer */
+.footer {
+    text-align: center;
+    margin-to
